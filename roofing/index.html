@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roofing website demo</title>
+<meta name="claude:search" content="A professional demo website for a fictional roofing contractor, Summit Ridge Roofing. It has a dusk hero scene with a quote form, stats, services, a storm-insurance section, a before-and-after roof slider, project gallery, process timeline, reviews area, financing band, FAQ and footer. Styled like a premium home-services contractor homepage in charcoal, white and red.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1316);--ink:light-dark(#151b20,#eef1f3);--soft:light-dark(#56636c,#a3b0b8);--char:#151b20;--char2:#1e262c;--red:#d63a22;--redd:#b52d18;--panel:light-dark(#f3f5f6,#171d21);--line:light-dark(#e1e6e9,#273038)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:800;line-height:1.02;margin:0 0 .35em;text-transform:none}
+h2{font-size:clamp(34px,4.4vw,52px)}h3{font-size:24px;font-weight:700}
+a{color:inherit}img,svg{max-width:100%}
+.band{padding-block:clamp(56px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kick{color:var(--red);font-weight:700;font-size:15px;margin:0 0 10px;display:flex;align-items:center;gap:10px}.kick::before{content:"";width:28px;height:3px;background:var(--red)}
+.lead{color:var(--soft);font-size:18px;max-width:42em;margin:0 0 36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:6px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border:0;font:700 16px Inter,sans-serif;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--redd);transform:translateY(-1px)}
+.btn.ol{background:transparent;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}.btn.ol:hover{background:rgba(255,255,255,.08)}
+:focus-visible{outline:3px solid #ff9a85;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.util{background:#0b0f12;color:#aeb9c0;font-size:14px;padding:9px max(5vw,16px)}
+.util .wrap{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center}
+.util .em{color:#fff;font-weight:600}.util .em b{color:#ff6a52}
+.pill{margin-left:auto;background:#2a3238;color:#fff;border-radius:999px;padding:3px 12px;font-size:13px}
+@media(max-width:700px){.util .hide{display:none}.pill{margin-left:0}}
+nav{position:sticky;top:0;z-index:40;background:light-dark(#fff,#0f1316);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:28px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto}
+.logo b{font:800 24px/1 "Barlow Condensed",sans-serif;letter-spacing:.3px}.logo small{display:block;font-size:12px;color:var(--soft);font-weight:600}
+.links{display:flex;gap:26px;font-weight:600;font-size:15px}.links a{text-decoration:none}.links a:hover{color:var(--red)}
+.ph{display:flex;align-items:center;gap:10px;text-decoration:none}.ph span{font-size:12px;color:var(--soft);display:block;font-weight:600}.ph b{font-size:18px}
+.phi{width:42px;height:42px;border-radius:50%;background:var(--panel);display:grid;place-items:center}
+@media(max-width:1080px){.links{display:none}}
+@media(max-width:640px){.ph,.navcta{display:none}}
+</style>
+<div class="util"><div class="wrap">
+  <span class="em"><b>●</b> 24/7 storm emergency line open</span>
+  <span class="hide">Mon–Sat 7am–7pm</span>
+  <span class="hide">Licensed · Bonded · Insured</span>
+  <span class="pill">Demo website · sample business</span>
+</div></div>
+<nav><div class="wrap">
+  <a class="logo" href="#top">
+    <svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true"><path d="M3 22 22 5l19 17" fill="none" stroke="#d63a22" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 20 22 11l10 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="10" y="24" width="24" height="13" rx="1.5" fill="currentColor"/></svg>
+    <div><b>SUMMIT RIDGE</b><small>Roofing &amp; Exteriors</small></div>
+  </a>
+  <div class="links"><a href="#services">Services</a><a href="#storm">Storm damage</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
+  <a class="ph" href="tel:+15555550142"><span class="phi"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z" fill="#d63a22"/></svg></span><div><span>Call for a free quote</span><b>(555) 555-0142</b></div></a>
+  <a class="btn navcta" href="#quote">Free inspection</a>
+</div></nav>
+
+<style>
+.hero{position:relative;background:#10161b;color:#fff;overflow:hidden}
+.scene{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(56px,8vw,120px) max(5vw,16px)}
+@media(max-width:940px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(46px,6.6vw,84px);text-shadow:0 2px 30px rgba(0,0,0,.4)}
+.hero p.sub{font-size:19px;color:#d4dde2;max-width:33em;margin:0 0 30px}
+.hcta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.rate{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.gbadge{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.08);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.14);padding:10px 16px;border-radius:10px}
+.gbadge b{font-size:22px}.st{color:#ffb800;letter-spacing:2px}
+.gbadge small{display:block;color:#b9c4ca;font-size:13px}
+.qcard{background:#fff;color:#151b20;border-radius:14px;padding:clamp(22px,3vw,32px);box-shadow:0 30px 70px rgba(0,0,0,.45);border-top:6px solid var(--red)}
+.qcard h3{font-size:30px;margin-bottom:4px}.qcard p{color:#56636c;margin:0 0 18px;font-size:15px}
+.fg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.fg .full{grid-column:1/-1}
+@media(max-width:480px){.fg{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:5px;color:#3a464e}
+input,select,textarea{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border-radius:6px;border:1.5px solid #d6dde1;background:#fff;color:#151b20;min-height:48px}
+input:focus,select:focus,textarea:focus{border-color:var(--red);outline:none;box-shadow:0 0 0 3px rgba(214,58,34,.18)}
+.qcard .btn{width:100%;margin-top:16px}
+.fine{font-size:13px;color:#6b7880;margin-top:10px;text-align:center}
+.ok{display:none;background:#e7f5ec;color:#14532d;border-radius:8px;padding:14px;margin-top:14px;font-weight:600;font-size:15px}
+</style>
+<header class="hero" id="top">
+  <svg class="scene" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a3a"/><stop offset=".55" stop-color="#5a4a5c"/><stop offset="1" stop-color="#e08a5a"/></linearGradient>
+      <radialGradient id="glow" cx=".78" cy=".72" r=".45"><stop offset="0" stop-color="#ffb070" stop-opacity=".7"/><stop offset="1" stop-color="#ffb070" stop-opacity="0"/></radialGradient>
+      <linearGradient id="roofG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b4652"/><stop offset="1" stop-color="#1b2229"/></linearGradient>
+      <linearGradient id="roofL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffc79a" stop-opacity=".35"/><stop offset="1" stop-color="#ffc79a" stop-opacity="0"/></linearGradient>
+      <pattern id="shg" width="26" height="15" patternUnits="userSpaceOnUse"><path d="M0 14.5h26M13 0v15" stroke="#0e1418" stroke-width="1.5" opacity=".6"/></pattern>
+      <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1317" stop-opacity=".96"/><stop offset=".5" stop-color="#0d1317" stop-opacity=".72"/><stop offset="1" stop-color="#0d1317" stop-opacity=".05"/></linearGradient>
+    </defs>
+    <rect width="1440" height="720" fill="url(#sky)"/>
+    <rect width="1440" height="720" fill="url(#glow)"/>
+    <circle cx="1180" cy="520" r="70" fill="#ffd2a0" opacity=".55"/>
+    <path d="M0 560c180-50 360-60 560-30s420 20 600-30 220-10 280 0v220H0z" fill="#2a2e3c" opacity=".7"/>
+    <g fill="#1a1f29"><circle cx="760" cy="470" r="70"/><circle cx="700" cy="500" r="52"/><rect x="752" y="500" width="14" height="110"/><circle cx="1380" cy="450" r="80"/><circle cx="1330" cy="500" r="55"/></g>
+    <g transform="translate(820 250)">
+      <rect x="40" y="190" width="460" height="230" fill="#d9d2c6"/>
+      <rect x="360" y="190" width="140" height="230" fill="#bfb6a8"/>
+      <path d="M0 205 270 30l270 175z" fill="url(#roofG)"/>
+      <path d="M0 205 270 30l270 175z" fill="url(#shg)"/>
+      <path d="M0 205 270 30 150 205z" fill="url(#roofL)"/>
+      <path d="M-8 208 270 26l278 182" fill="none" stroke="#d63a22" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="370" y="70" width="38" height="70" fill="#6b3a2d"/><rect x="364" y="62" width="50" height="12" fill="#4e2a20"/>
+      <g fill="#ffcf8a"><rect x="80" y="250" width="90" height="74"/><rect x="390" y="250" width="80" height="74"/></g>
+      <path d="M125 250v74M80 287h90M430 250v74M390 287h80" stroke="#c9bfb1" stroke-width="6"/>
+      <rect x="230" y="290" width="70" height="130" rx="3" fill="#5a2a22"/>
+      <rect x="20" y="420" width="500" height="14" fill="#9c9387"/>
+      <rect x="220" y="140" width="100" height="40" fill="#ffcf8a" opacity=".9"/>
+    </g>
+    <path d="M0 640c240-30 520-30 800-10s480 20 640-10v100H0z" fill="#141a20"/>
+    <rect width="1440" height="720" fill="url(#fade)"/>
+  </svg>
+  <div class="wrap">
+    <div>
+      <h1>Protecting your home from the top down.</h1>
+      <p class="sub">Roof replacement, storm repair and insurance claims handled start to finish by one local crew — with a written warranty on every job.</p>
+      <div class="hcta"><a class="btn" href="#quote">Get my free inspection</a><a class="btn ol" href="tel:+15555550142">Call (555) 555-0142</a></div>
+      <div class="rate">
+        <div class="gbadge"><b>5.0</b><div><div class="st">★★★★★</div><small>Google reviews</small></div></div>
+        <div class="gbadge"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" fill="#d63a22"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b style="font-size:16px">Workmanship warranty</b><small>On every installation</small></div></div>
+      </div>
+    </div>
+    <form class="qcard" id="hq" novalidate>
+      <h3>Free roof inspection</h3>
+      <p>Takes 30 seconds. We'll call within one business day.</p>
+      <div class="fg">
+        <div><label for="h-name">Full name</label><input id="h-name" autocomplete="name"></div>
+        <div><label for="h-phone">Phone</label><input id="h-phone" type="tel" autocomplete="tel"></div>
+        <div><label for="h-zip">ZIP code</label><input id="h-zip" inputmode="numeric" autocomplete="postal-code"></div>
+        <div><label for="h-need">I need help with</label><select id="h-need"><option>Storm / hail damage</option><option>Roof replacement</option><option>Leak repair</option><option>Inspection only</option></select></div>
+      </div>
+      <button class="btn" type="submit">Schedule my inspection →</button>
+      <div class="fine">No cost, no obligation, no pushy sales.</div>
+      <div class="ok" role="status">Thanks! On the live site this goes straight to the owner's phone and inbox.</div>
+    </form>
+  </div>
+</header>
+
+<style>
+.stats{background:var(--red);color:#fff;padding:30px max(5vw,16px)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat b{display:block;font:800 clamp(38px,4.4vw,54px)/1 "Barlow Condensed",sans-serif}
+.stat span{font-weight:500;opacity:.92}
+.smpl{max-width:1240px;margin:10px auto 0;font-size:13px;opacity:.8}
+</style>
+<section class="stats"><div class="wrap" id="stats"></div><div class="smpl">Sample figures for this demo.</div></section>
+
+<style>
+.svcg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px}
+.svc{background:var(--panel);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.12)}
+.svc .pic{aspect-ratio:16/8;background:#1e262c;display:block}
+.svc .pic svg{width:100%;height:100%;display:block}
+.svc .bd{padding:22px 24px 26px}
+.svc p{color:var(--soft);margin:0 0 14px}
+.more{color:var(--red);font-weight:700;text-decoration:none}
+</style>
+<section class="band" id="services"><div class="wrap">
+  <p class="kick">What we do</p>
+  <h2>Complete roofing services, one accountable crew.</h2>
+  <p class="lead">From a single missing shingle to a full tear-off, every job gets the same inspection, written quote and clean-up standard.</p>
+  <div class="svcg" id="svcs"></div>
+</div></section>
+
+<style>
+.storm{background:var(--char);color:#fff}
+.storm .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center}
+@media(max-width:900px){.storm .wrap{grid-template-columns:minmax(0,1fr)}}
+.storm .lead{color:#b9c4ca}
+.chk{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:14px}
+.chk li{display:flex;gap:14px;align-items:flex-start;font-size:17px}
+.chk li svg{flex:none;margin-top:3px}
+.chk b{display:block}.chk span{color:#b9c4ca;font-size:15px}
+.stormart{border-radius:16px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.stormart svg{display:block;width:100%;height:auto}
+</style>
+<section class="band storm" id="storm"><div class="wrap">
+  <div>
+    <p class="kick">Storm &amp; hail damage</p>
+    <h2>Hail hit your roof? We'll handle the insurance.</h2>
+    <p class="lead">Most homeowners don't know their roof is damaged until it leaks. We document everything your adjuster needs — and meet them on your roof.</p>
+    <ul class="chk" id="chk"></ul>
+    <a class="btn" href="#quote">Book a storm inspection</a>
+  </div>
+  <div class="stormart">
+    <svg viewBox="0 0 600 460" role="img" aria-label="Illustration of a roofer inspecting hail damage on a roof during a storm">
+      <defs><linearGradient id="ss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3644"/><stop offset="1" stop-color="#53606c"/></linearGradient></defs>
+      <rect width="600" height="460" fill="url(#ss)"/>
+      <g fill="#7d8894"><ellipse cx="150" cy="70" rx="120" ry="40"/><ellipse cx="260" cy="55" rx="110" ry="42"/><ellipse cx="450" cy="80" rx="140" ry="44"/></g>
+      <g fill="#5f6a76"><ellipse cx="90" cy="95" rx="100" ry="30"/><ellipse cx="520" cy="105" rx="110" ry="30"/></g>
+      <path d="M300 95 270 160h30l-24 62 64-86h-34l26-41z" fill="#ffd36b"/>
+      <g fill="#e8eef3" id="hail"></g>
+      <path d="M0 300 300 180l300 120v160H0z" fill="#2a333c"/>
+      <path d="M0 300 300 180l300 120v160H0z" fill="url(#shg)"/>
+      <path d="M-5 302 300 176l305 126" fill="none" stroke="#d63a22" stroke-width="10" stroke-linecap="round"/>
+      <g fill="none" stroke="#ff6a52" stroke-width="3"><circle cx="210" cy="300" r="16"/><circle cx="380" cy="330" r="16"/><circle cx="300" cy="380" r="16"/></g>
+      <g fill="#11161b"><circle cx="210" cy="300" r="4"/><circle cx="380" cy="330" r="4"/><circle cx="300" cy="380" r="4"/></g>
+      <g transform="translate(430 250)">
+        <path d="M14 70 2 104M40 70l12 32" stroke="#1d252b" stroke-width="11" stroke-linecap="round"/>
+        <rect x="4" y="22" width="44" height="54" rx="11" fill="#d63a22"/>
+        <rect x="16" y="22" width="20" height="54" fill="#f2f2f2" opacity=".25"/>
+        <circle cx="26" cy="12" r="12" fill="#e2ad88"/>
+        <path d="M11 10a15 12 0 0 1 30 0z" fill="#ffd36b"/><rect x="9" y="7" width="34" height="5" rx="2.5" fill="#f0b931"/>
+        <path d="M6 40-16 52" stroke="#e2ad88" stroke-width="8" stroke-linecap="round"/>
+        <rect x="-38" y="38" width="26" height="34" rx="3" fill="#f5f5f5"/><path d="M-33 48h16M-33 55h16M-33 62h10" stroke="#9aa4ac" stroke-width="2.5"/>
+      </g>
+    </svg>
+  </div>
+</div></section>
+
+<style>
+.ba .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,72px);align-items:center}
+@media(max-width:900px){.ba .wrap{grid-template-columns:minmax(0,1fr)}}
+.slider{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:#222;box-shadow:0 20px 50px rgba(0,0,0,.18);user-select:none}
+.slider svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.slider .after{clip-path:inset(0 0 0 var(--p,50%))}
+.handle{position:absolute;top:0;bottom:0;left:var(--p,50%);width:4px;margin-left:-2px;background:#fff;pointer-events:none}
+.handle::after{content:"◂ ▸";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:#151b20;font-size:14px;font-weight:700;border-radius:999px;padding:10px 12px;box-shadow:0 4px 14px rgba(0,0,0,.3);white-space:nowrap}
+.tag{position:absolute;top:14px;background:rgba(0,0,0,.65);color:#fff;font-weight:700;font-size:14px;padding:6px 12px;border-radius:6px}
+.slider input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+</style>
+<section class="band ba" id="projects"><div class="wrap">
+  <div>
+    <p class="kick">See the difference</p>
+    <h2>Before and after, on the same house.</h2>
+    <p class="lead" style="margin-bottom:22px">Drag the slider. Curling, missing and storm-dented shingles replaced with impact-resistant architectural shingles, new flashing and ridge vents.</p>
+    <p style="color:var(--soft);font-size:14px;margin:0">Illustration for demo. On your site, these are photos of your own jobs.</p>
+  </div>
+  <div class="slider" id="sl" style="--p:50%">
+    <svg viewBox="0 0 800 500" aria-hidden="true" id="bef"></svg>
+    <svg viewBox="0 0 800 500" aria-hidden="true" class="after" id="aft"></svg>
+    <span class="tag" style="left:14px">Before</span><span class="tag" style="right:14px;background:var(--red)">After</span>
+    <div class="handle"></div>
+    <input type="range" min="0" max="100" value="50" id="slr" aria-label="Before and after comparison slider">
+  </div>
+</div></section>
+
+<style>
+.gal{background:var(--panel)}
+.galg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.proj{background:var(--bg);border-radius:14px;overflow:hidden}
+.proj svg{display:block;width:100%;height:auto}
+.proj .bd{padding:18px 22px 22px}
+.proj h3{font-size:22px;margin-bottom:6px}
+.meta{display:flex;flex-wrap:wrap;gap:8px}.meta span{background:var(--panel);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600;color:var(--soft)}
+</style>
+<section class="band gal"><div class="wrap">
+  <p class="kick">Recent projects</p>
+  <h2>Roofs we're proud to put our name on.</h2>
+  <p class="lead">Every material, every budget — installed to manufacturer spec so your warranty stays valid.</p>
+  <div class="galg" id="gal"></div>
+</div></section>
+
+<style>
+.proc{background:var(--bg)}
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative}
+.tl::before{content:"";position:absolute;left:28px;right:28px;top:28px;height:3px;background:var(--line)}
+@media(max-width:860px){.tl{grid-template-columns:minmax(0,1fr)}.tl::before{left:27px;right:auto;top:0;bottom:0;width:3px;height:auto}.step{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:18px}}
+.step{position:relative}
+.num{width:56px;height:56px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:800 26px "Barlow Condensed",sans-serif;margin-bottom:18px;box-shadow:0 0 0 8px var(--bg)}
+.step p{color:var(--soft);margin:0}
+.step .d{font-size:14px;font-weight:700;color:var(--red);margin-bottom:4px}
+</style>
+<section class="band proc" id="process"><div class="wrap">
+  <p class="kick">How it works</p>
+  <h2>Four steps. No surprises.</h2>
+  <p class="lead">You'll always know what's happening, what it costs, and when we'll be done.</p>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+.rev{background:var(--char2);color:#fff}
+.revtop{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:end;margin-bottom:34px}
+@media(max-width:760px){.revtop{grid-template-columns:minmax(0,1fr)}}
+.rev .lead{color:#b9c4ca;margin:0}
+.gbox{background:#fff;color:#151b20;border-radius:14px;padding:18px 24px;display:flex;gap:18px;align-items:center}
+.gbox b{font:800 50px/1 "Barlow Condensed",sans-serif}
+.gbox small{color:#56636c;display:block}
+.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.rc{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:24px}
+.rc .ln{height:11px;border-radius:6px;background:rgba(255,255,255,.14);margin:11px 0}
+.who{display:flex;align-items:center;gap:12px;margin-top:20px;color:#b9c4ca;font-size:14px}
+.av{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.16)}
+.rnote{margin-top:18px;font-size:14px;color:#93a0a8}
+</style>
+<section class="band rev" id="reviews"><div class="wrap">
+  <div class="revtop">
+    <div><p class="kick">Reviews</p><h2>Your Google reviews, working for you 24/7.</h2><p class="lead">Your real reviews load here automatically — the first thing a nervous homeowner wants to see.</p></div>
+    <div class="gbox"><b>5.0</b><div><div class="st" style="font-size:20px">★★★★★</div><small>Average Google rating</small></div></div>
+  </div>
+  <div class="rg" id="rg"></div>
+  <p class="rnote">Placeholder cards — this sample business has no reviews.</p>
+</div></section>
+
+<style>
+.fin{background:var(--red);color:#fff;padding:clamp(40px,5vw,64px) max(5vw,16px)}
+.fin .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.fin h2{margin:0 0 6px}.fin p{margin:0;font-size:18px;opacity:.95;max-width:38em}
+.fin .btn{background:#fff;color:var(--red)}.fin .btn:hover{background:#f3f3f3}
+</style>
+<section class="fin"><div class="wrap">
+  <div><h2>New roof now, easy monthly payments.</h2><p>Flexible financing options with fast approval, so a roof emergency doesn't become a budget emergency.</p></div>
+  <a class="btn" href="#quote">Check my options</a>
+</div></section>
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,72px)}
+@media(max-width:900px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:700;font-size:18px;padding:16px 0;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:28px;color:var(--red);line-height:1;flex:none;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 18px;color:var(--soft)}
+</style>
+<section class="band faq" id="faq"><div class="wrap">
+  <div><p class="kick">Questions</p><h2>Straight answers before you call.</h2><p class="lead">Still unsure? Call us — a real person answers, not a call center.</p><a class="btn" href="tel:+15555550142">Call (555) 555-0142</a></div>
+  <div id="faqs"></div>
+</div></section>
+
+<style>
+.final{background:var(--char);color:#fff}
+.final .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,72px);align-items:center}
+@media(max-width:900px){.final .wrap{grid-template-columns:minmax(0,1fr)}}
+.final .lead{color:#b9c4ca}
+.contact{display:grid;gap:16px;margin-top:10px}
+.contact div{display:flex;gap:14px;align-items:center}
+.contact .phi{background:rgba(255,255,255,.08)}
+.contact b{display:block;font-size:18px}.contact span{color:#b9c4ca;font-size:14px}
+</style>
+<section class="band final" id="quote"><div class="wrap">
+  <div>
+    <p class="kick">Get started</p>
+    <h2>Book your free, no-pressure roof inspection.</h2>
+    <p class="lead">We'll inspect, photograph and explain everything — then you decide. Most inspections take under an hour.</p>
+    <div class="contact">
+      <div><span class="phi"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z" fill="#ff6a52"/></svg></span><div><b>(555) 555-0142</b><span>Mon–Sat 7am–7pm · 24/7 for storm emergencies</span></div></div>
+      <div><span class="phi"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="#ff6a52" stroke-width="2"/><path d="m3 6 9 7 9-7" fill="none" stroke="#ff6a52" stroke-width="2"/></svg></span><div><b>hello@summitridge.example</b><span>We reply within one business day</span></div></div>
+    </div>
+  </div>
+  <form class="qcard" id="fq" novalidate>
+    <h3>Request your inspection</h3>
+    <p>Tell us a little about your roof.</p>
+    <div class="fg">
+      <div><label for="f-name">Full name</label><input id="f-name" autocomplete="name"></div>
+      <div><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel"></div>
+      <div class="full"><label for="f-addr">Property address</label><input id="f-addr" autocomplete="street-address"></div>
+      <div><label for="f-type">Roof type</label><select id="f-type"><option>Asphalt shingle</option><option>Metal</option><option>Tile</option><option>Flat / low-slope</option><option>Not sure</option></select></div>
+      <div><label for="f-age">Roof age</label><select id="f-age"><option>Under 10 years</option><option>10–20 years</option><option>20+ years</option><option>Not sure</option></select></div>
+      <div class="full"><label for="f-msg">What's going on?</label><textarea id="f-msg" rows="3"></textarea></div>
+    </div>
+    <button class="btn" type="submit">Send my request →</button>
+    <div class="ok" role="status">Thanks! On the live site this goes straight to the owner's phone and inbox.</div>
+  </form>
+</div></section>
+
+<style>
+footer{background:#0b0f12;color:#9aa6ae;padding:56px max(5vw,16px) 100px;font-size:15px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px}
+@media(max-width:860px){.fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:480px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+footer h4{color:#fff;font-size:15px;margin:0 0 14px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.fbot{border-top:1px solid #222a30;margin-top:40px;padding-top:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.fbot b{color:#fff}
+.mcall{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+@media(max-width:700px){.mcall{display:flex}}
+</style>
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><div class="logo" style="color:#fff;margin-bottom:14px"><svg width="40" height="36" viewBox="0 0 44 40" aria-hidden="true"><path d="M3 22 22 5l19 17" fill="none" stroke="#d63a22" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 20 22 11l10 9" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="10" y="24" width="24" height="13" rx="1.5" fill="#fff"/></svg><div><b>SUMMIT RIDGE</b><small style="color:#9aa6ae">Roofing &amp; Exteriors</small></div></div><p style="margin:0">Local, family-run roofing contractor. Licensed, bonded and insured.</p></div>
+    <div><h4>Services</h4><ul><li><a href="#services">Roof replacement</a></li><li><a href="#storm">Storm &amp; hail repair</a></li><li><a href="#services">Leak repair</a></li><li><a href="#services">Gutters</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#projects">Projects</a></li><li><a href="#process">Our process</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li>(555) 555-0142</li><li>hello@summitridge.example</li><li>Mon–Sat 7am–7pm</li></ul></div>
+  </div>
+  <div class="fbot"><span>Summit Ridge Roofing is a sample business for demonstration.</span><span>Website designed by <b>Keystone Web Studio</b></span></div>
+</div></footer>
+<a class="btn mcall" href="tel:+15555550142">📞 Tap to call (555) 555-0142</a>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+$('stats').innerHTML=[['1,200+','Roofs installed'],['24 hr','Storm response'],['15 yrs','Local experience'],['$0','Inspection cost']].map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
+
+/* reusable house illustration */
+function house(o){
+  const roof=o.roof||'#2e3943',walls=o.walls||'#e6dfd3',sky=o.sky||['#bcd9ea','#eaf4f9'],id=o.id;
+  let shg=`<pattern id="p${id}" width="${o.metal?18:24}" height="${o.metal?400:14}" patternUnits="userSpaceOnUse">${o.metal?`<path d="M0 0v400" stroke="#000" stroke-opacity=".28" stroke-width="2"/><path d="M3 0v400" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>`:`<path d="M0 13.5h24M12 0v14" stroke="#000" stroke-opacity=".35" stroke-width="1.4"/>`}</pattern>`;
+  let wear='';
+  if(o.worn){wear=`<g fill="#7a6a55" opacity=".85"><path d="M300 150l40 6-6 14-38-4z"/><path d="M470 190l34 4-4 12-32-2z"/><path d="M380 240l40 4-4 12-38-2z"/></g><g fill="#8e9a7a" opacity=".55"><ellipse cx="250" cy="210" rx="40" ry="10"/><ellipse cx="520" cy="240" rx="50" ry="10"/></g><path d="M200 255 400 120l200 135" fill="none" stroke="#6b5a48" stroke-width="7" stroke-linecap="round" stroke-dasharray="40 18"/><path d="M560 250q20 30 6 50" stroke="#6b5a48" stroke-width="5" fill="none"/>`}
+  return `<defs><linearGradient id="s${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}"/></linearGradient><linearGradient id="l${id}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>${shg}</defs>
+  <rect width="800" height="500" fill="url(#s${id})"/>
+  <path d="M0 380c160-30 320-36 480-14s240 4 320-16v150H0z" fill="${o.worn?'#a7b38a':'#86b98c'}"/>
+  <g fill="${o.worn?'#7d8a62':'#5f9a69'}"><circle cx="110" cy="300" r="62"/><circle cx="80" cy="330" r="40"/><rect x="104" y="330" width="12" height="60" fill="#6b4a32"/></g>
+  <rect x="230" y="250" width="340" height="170" fill="${walls}"/><rect x="470" y="250" width="100" height="170" fill="#000" opacity=".07"/>
+  <path d="M200 262 400 120l200 142z" fill="${roof}"/><path d="M200 262 400 120l200 142z" fill="url(#p${id})"/><path d="M200 262 400 120 330 262z" fill="url(#l${id})"/>
+  ${o.worn?'':`<path d="M194 265 400 116l206 149" fill="none" stroke="${o.trim||'#d63a22'}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`}
+  <rect x="480" y="150" width="30" height="62" fill="#7b4433"/><rect x="474" y="144" width="42" height="10" fill="#5a3024"/>
+  <g fill="${o.worn?'#c9d2d6':'#cfe6f2'}" stroke="#fff" stroke-width="6"><rect x="260" y="296" width="72" height="60"/><rect x="470" y="296" width="72" height="60"/></g>
+  <rect x="368" y="320" width="62" height="100" rx="3" fill="${o.door||'#5a2a22'}"/>
+  <rect x="220" y="418" width="360" height="10" fill="#b7ae9f"/>${wear}`;
+}
+$('bef').innerHTML=house({id:'b',worn:1,roof:'#5b5650',walls:'#d9d1c2',sky:['#c9d3d8','#eef1f2'],door:'#6a4a3a'});
+$('aft').innerHTML=house({id:'a',roof:'#27313a',walls:'#efe9df'});
+const sl=$('sl'),slr=$('slr');slr.addEventListener('input',()=>sl.style.setProperty('--p',slr.value+'%'));
+
+/* services */
+const S=[
+ ['Roof replacement','Full tear-off and install with architectural, impact-resistant or designer shingles — most homes finished in one day.',{roof:'#27313a'}],
+ ['Storm & hail repair','Emergency tarping within 24 hours and permanent repairs that match your existing roof.',{roof:'#3a4450',sky:['#5d6a78','#a9b4bd']}],
+ ['Metal roofing','Standing-seam metal that lasts 40+ years, sheds snow and lowers cooling bills.',{roof:'#5d6f7d',metal:1,trim:'#2b3640'}],
+ ['Leak detection & repair','We trace leaks to the real source — flashing, vents, chimneys or valleys — and fix them for good.',{roof:'#2f3a33',walls:'#e8e0d0'}],
+ ['Insurance claims','Detailed photo reports, adjuster meetings and supplement filing so you get what your policy owes.',{roof:'#4a3a34',walls:'#efe7da'}],
+ ['Gutters & ventilation','Seamless gutters, guards and ridge vents that protect your roof deck and foundation.',{roof:'#243039',sky:['#f3c9a2','#fbe8d6']}]
+];
+$('svcs').innerHTML=S.map(([t,d,o],i)=>`<article class="svc"><span class="pic"><svg viewBox="140 90 520 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${house({...o,id:'s'+i})}</svg></span><div class="bd"><h3>${t}</h3><p>${d}</p><a class="more" href="#quote">Get a quote →</a></div></article>`).join('');
+
+/* storm checklist */
+const ck='<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#d63a22"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+$('chk').innerHTML=[['Free storm inspection','Photo report of every dent, crack and missing shingle.'],['We meet your adjuster','So nothing gets missed or under-paid.'],['You pay only your deductible','On approved insurance claims.']].map(([b,s])=>`<li>${ck}<div><b>${b}</b><span>${s}</span></div></li>`).join('');
+let hail='';for(let i=0;i<46;i++){const x=(i*137)%600,y=110+((i*71)%170);hail+=`<circle cx="${x}" cy="${y}" r="${2+(i%3)}"/>`}$('hail').innerHTML=hail;
+
+/* gallery */
+const G=[
+ ['Architectural shingle replacement','Two-story home',['Charcoal shingles','1 day'],{roof:'#2a333b'}],
+ ['Standing-seam metal roof','Ranch home',['Slate-blue metal','3 days'],{roof:'#4f6474',metal:1,trim:'#25303a',walls:'#f1ece4'}],
+ ['Hail damage insurance job','Family home',['Impact-resistant','Claim approved'],{roof:'#3d3631',walls:'#ece3d5',door:'#2c4a5a'}]
+];
+$('gal').innerHTML=G.map(([t,s,m,o],i)=>`<article class="proj"><svg viewBox="140 90 520 340" aria-hidden="true">${house({...o,id:'g'+i})}</svg><div class="bd"><h3>${t}</h3><div style="color:var(--soft);margin-bottom:12px">${s}</div><div class="meta">${m.map(x=>`<span>${x}</span>`).join('')}</div></div></article>`).join('');
+
+/* timeline */
+$('tl').innerHTML=[['Day 1','Free inspection','We inspect every inch and send you photos of what we find.'],['Day 2–3','Clear written quote','Itemized pricing, material choices and insurance help.'],['Install day','Expert installation','Tear-off, new underlayment, flashing and shingles — usually in one day.'],['Same day','Clean-up & warranty','Magnetic nail sweep, final walkthrough, warranty in hand.']].map(([d,t,p],i)=>`<div class="step"><div class="num">${i+1}</div><div><div class="d">${d}</div><h3>${t}</h3><p>${p}</p></div></div>`).join('');
+
+/* reviews placeholders */
+$('rg').innerHTML=[0,1,2].map(i=>`<div class="rc"><div class="st">★★★★★</div><div class="ln" style="width:96%"></div><div class="ln" style="width:90%"></div><div class="ln" style="width:${60+i*8}%"></div><div class="who"><span class="av"></span><span>Verified Google review</span></div></div>`).join('');
+
+/* faq */
+const F=[
+ ['How do I know if my roof needs replacing?','Common signs are curling or missing shingles, granules in the gutters, water stains on ceilings, and a roof older than 20 years. Our free inspection tells you for sure — with photos.'],
+ ['Will insurance pay for my new roof?','If your roof has storm or hail damage, your policy often covers replacement minus your deductible. We document the damage and meet your adjuster to make the claim straightforward.'],
+ ['How long does a roof replacement take?','Most homes are completed in a single day. Larger or more complex roofs can take two to three days.'],
+ ['Do you offer financing?','Yes. Flexible monthly payment plans with quick approval are available on most projects.'],
+ ['What warranty do I get?','Every installation includes a written workmanship warranty, plus the manufacturer\u2019s material warranty.']
+];
+$('faqs').innerHTML=F.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* forms */
+for(const id of ['hq','fq']){const f=$(id);f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.ok').style.display='block';f.reset();});}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
