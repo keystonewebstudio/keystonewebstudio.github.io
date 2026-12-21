@@ -311,12 +311,12 @@ document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=
 $('bf').addEventListener('submit',e=>{e.preventDefault();go(4);});
 const PJ=[['Driveway','Replace or new',8,12],['Patio','Backyard living',9,14],['Sidewalk','Walkways &amp; steps',7,11],['Stamped','Stone &amp; brick looks',14,20]];
 const FO=[['Broom finish',1],['Exposed aggregate',1.15],['Colored',1.1],['Sealed',1.05]];let pi=0,fi=0;
-$$('proj').innerHTML=PJ.map((p,i)=>'<button type="button" class="pj" aria-pressed="'+(i===0)+'">'+p[0]+'<small>'+p[1]+'</small></button>').join('');
-$$('fin2').innerHTML=FO.map((f,i)=>'<button type="button" class="fo" aria-pressed="'+(i===0)+'">'+f[0]+'</button>').join('');
-function cc(){const s=+$$('sq').value,p=PJ[pi],m=FO[fi][1];$$('sqO').textContent=s.toLocaleString()+' sq ft';const lo=Math.round(s*p[2]*m/50)*50,hi=Math.round(s*p[3]*m/50)*50;$$('cprice').textContent='$'+lo.toLocaleString()+' \u2013 $'+hi.toLocaleString();$$('cbarI').style.width=Math.min(100,s/20)+'%';}
+$('proj').innerHTML=PJ.map((p,i)=>'<button type="button" class="pj" aria-pressed="'+(i===0)+'">'+p[0]+'<small>'+p[1]+'</small></button>').join('');
+$('fin2').innerHTML=FO.map((f,i)=>'<button type="button" class="fo" aria-pressed="'+(i===0)+'">'+f[0]+'</button>').join('');
+function cc(){const s=+$('sq').value,p=PJ[pi],m=FO[fi][1];$('sqO').textContent=s.toLocaleString()+' sq ft';const lo=Math.round(s*p[2]*m/50)*50,hi=Math.round(s*p[3]*m/50)*50;$('cprice').textContent='$'+lo.toLocaleString()+' \u2013 $'+hi.toLocaleString();$('cbarI').style.width=Math.min(100,s/20)+'%';}
 document.querySelectorAll('.pj').forEach((b,i)=>b.addEventListener('click',()=>{pi=i;document.querySelectorAll('.pj').forEach((x,j)=>x.setAttribute('aria-pressed',j===i));cc();pickChip(PJ[i][0]);}));
 document.querySelectorAll('.fo').forEach((b,i)=>b.addEventListener('click',()=>{fi=i;document.querySelectorAll('.fo').forEach((x,j)=>x.setAttribute('aria-pressed',j===i));cc();}));
-$$('sq').addEventListener('input',cc);cc();
+$('sq').addEventListener('input',cc);cc();
 }
 </script>
 </body>

@@ -302,14 +302,14 @@ document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=
 $('bf').addEventListener('submit',e=>{e.preventDefault();go(4);});
 let pk='';for(let i=0;i<10;i++){const x=40+i*38;pk+='<path class="pk" style="animation-delay:'+(i*.12)+'s" d="M'+x+' 330V150l16-18 16 18v180z" fill="url(#wd)" stroke="#9c6236" stroke-width="2"/>';}document.getElementById('pk').innerHTML=pk;
 const ST=[['Wood privacy','Classic cedar, 6 ft',26,42,'wood'],['Vinyl privacy','No painting, ever',32,48,'vinyl'],['Aluminum','Elegant, pool-safe',35,60,'alu'],['Chain link','Budget friendly',14,24,'chain']];
-let cur=0;$$('styles').innerHTML=ST.map((s,i)=>'<button type="button" class="sty" aria-pressed="'+(i===0)+'">'+s[0]+'<small>'+s[1]+'</small></button>').join('');
+let cur=0;$('styles').innerHTML=ST.map((s,i)=>'<button type="button" class="sty" aria-pressed="'+(i===0)+'">'+s[0]+'<small>'+s[1]+'</small></button>').join('');
 function draw(){const t=ST[cur][4];let g='<rect width="400" height="140" fill="#2f261e"/><rect y="118" width="400" height="22" fill="#4f6b3a"/>';for(let i=0;i<12;i++){const x=10+i*33;if(t==='wood')g+='<path d="M'+x+' 120V36l13-12 13 12v84z" fill="#c98a55"/>';else if(t==='vinyl')g+='<rect x="'+x+'" y="30" width="30" height="90" rx="2" fill="#f4f1ec"/>';else if(t==='alu')g+='<rect x="'+(x+12)+'" y="40" width="4" height="80" fill="#1f1f1f"/><circle cx="'+(x+14)+'" cy="38" r="4" fill="#1f1f1f"/>';}
 if(t==='wood')g+='<rect x="0" y="50" width="400" height="6" fill="#a56a3c"/><rect x="0" y="96" width="400" height="6" fill="#a56a3c"/>';if(t==='alu')g+='<rect y="50" width="400" height="5" fill="#1f1f1f"/><rect y="104" width="400" height="5" fill="#1f1f1f"/>';
 if(t==='chain'){g+='<pattern id="ch" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 7l7-7 7 7-7 7z" fill="none" stroke="#b9c0c7" stroke-width="1.6"/></pattern><rect x="0" y="40" width="400" height="80" fill="url(#ch)"/><rect y="38" width="400" height="4" fill="#9aa3ab"/>';for(let i=0;i<5;i++)g+='<rect x="'+(20+i*90)+'" y="34" width="6" height="86" fill="#9aa3ab"/>';}
-$$('fprev').innerHTML=g;calc();}
-function calc(){const L=+$$('flen').value,s=ST[cur];$$('flenO').textContent=L+' ft';const lo=Math.round(L*s[2]/50)*50,hi=Math.round(L*s[3]/50)*50;$$('fprice').textContent='$'+lo.toLocaleString()+' \u2013 $'+hi.toLocaleString();}
+$('fprev').innerHTML=g;calc();}
+function calc(){const L=+$('flen').value,s=ST[cur];$('flenO').textContent=L+' ft';const lo=Math.round(L*s[2]/50)*50,hi=Math.round(L*s[3]/50)*50;$('fprice').textContent='$'+lo.toLocaleString()+' \u2013 $'+hi.toLocaleString();}
 document.querySelectorAll('.sty').forEach((b,i)=>b.addEventListener('click',()=>{cur=i;document.querySelectorAll('.sty').forEach((x,j)=>x.setAttribute('aria-pressed',j===i));draw();pickChip(ST[i][0]);}));
-$$('flen').addEventListener('input',calc);draw();
+$('flen').addEventListener('input',calc);draw();
 }
 </script>
 </body>

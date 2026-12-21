@@ -301,8 +301,8 @@ function go(n){document.querySelectorAll('.pane').forEach(p=>p.classList.toggle(
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.go)));
 $('bf').addEventListener('submit',e=>{e.preventDefault();go(4);});
 const E=[['Shut off the main water valve','Usually where the water line enters the house, near the water heater or outside by the meter.'],['Turn off the water heater','Switch electric heaters off at the breaker; set gas heaters to "pilot".'],['Open a faucet on the lowest floor','This drains pressure out of the pipes and slows the leak.'],['Move valuables and take photos','Pictures of the damage help with your insurance claim.']];
-$$('chk').innerHTML=E.map((e,i)=>'<button type="button" class="ci" aria-pressed="false"><span class="bx">&#10003;</span><span><b>'+(i+1)+'. '+e[0]+'</b><span>'+e[1]+'</span></span></button>').join('');
-const cis=document.querySelectorAll('.ci');cis.forEach(c=>c.addEventListener('click',()=>{c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');const n=[...cis].filter(x=>x.getAttribute('aria-pressed')==='true').length;$$('pbar').style.width=(n*25)+'%';$$('ptxt').textContent=n===4?'All done. Help is on the way.':n+' of 4 done';}));
+$('chk').innerHTML=E.map((e,i)=>'<button type="button" class="ci" aria-pressed="false"><span class="bx">&#10003;</span><span><b>'+(i+1)+'. '+e[0]+'</b><span>'+e[1]+'</span></span></button>').join('');
+const cis=document.querySelectorAll('.ci');cis.forEach(c=>c.addEventListener('click',()=>{c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');const n=[...cis].filter(x=>x.getAttribute('aria-pressed')==='true').length;$('pbar').style.width=(n*25)+'%';$('ptxt').textContent=n===4?'All done. Help is on the way.':n+' of 4 done';}));
 }
 </script>
 </body>
